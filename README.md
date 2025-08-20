@@ -1,12 +1,28 @@
-# React + Vite
+Project Name: Weather App
+Live Demo: weather-app-ochre-nine-13.vercel.app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Description:
+A modern, responsive weather forecasting application built with React/Next.js and Tailwind CSS. The app provides real-time weather data for any location, including current conditions, hourly forecasts, and daily summaries. Users can either allow automatic geolocation detection or search for a city manually to get accurate weather information.
 
-Currently, two official plugins are available:
+Key Features:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Current Weather: Displays temperature, humidity, wind speed, and weather conditions.
 
-## Expanding the ESLint configuration
+Hourly Forecast: Shows detailed temperature and condition changes for upcoming hours.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Daily Forecast: Summarizes weather for the upcoming days.
+
+Location Support: Automatically detects user location or allows manual city search.
+
+Responsive Design: Fully optimized for desktop, tablet, and mobile devices.
+
+Technologies Used:
+
+Next.js / React – for building the interactive UI and managing state.
+
+Tailwind CSS – for modern, responsive styling.
+
+Open-Meteo API – to fetch accurate weather data.
+
+Outcome:
+A visually appealing, easy-to-use weather application that provides accurate and timely weather information to users in a simple interface.
